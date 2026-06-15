@@ -1,0 +1,95 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8135
+    [34mall[39m: [
+      [34;4mApp\Models\Post[39;24m {#7296
+        [34mid[39m: [35m1[39m,
+        [34mcreated_at[39m: [32m"[39m[32m2026-06-14 08:53:47[39m[32m"[39m,
+        [34mupdated_at[39m: [32m"[39m[32m2026-06-14 08:53:47[39m[32m"[39m,
+        [34mtitle[39m: [32m"[39m[32mLaravelのリレーション入門[39m[32m"[39m,
+        [34mcontent[39m: [32m"[39m[32mLaravelのEloquentリレーションについて解説します。[39m[32m"[39m,
+        [34mcomments[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8134
+          [34mall[39m: [
+            [34;4mApp\Models\Comment[39;24m {#7275
+              [34mid[39m: [35m1[39m,
+              [34mpost_id[39m: [35m1[39m,
+              [34mbody[39m: [32m"[39m[32mとても分かりやすい記事でした！[39m[32m"[39m,
+              [34mcreated_at[39m: [32m"[39m[32m2026-06-14 08:53:57[39m[32m"[39m,
+              [34mupdated_at[39m: [32m"[39m[32m2026-06-14 08:53:57[39m[32m"[39m,
+            },
+            [34;4mApp\Models\Comment[39;24m {#7279
+              [34mid[39m: [35m2[39m,
+              [34mpost_id[39m: [35m1[39m,
+              [34mbody[39m: [32m"[39m[32mリレーションの理解が深まりました。[39m[32m"[39m,
+              [34mcreated_at[39m: [32m"[39m[32m2026-06-14 08:53:57[39m[32m"[39m,
+              [34mupdated_at[39m: [32m"[39m[32m2026-06-14 08:53:57[39m[32m"[39m,
+            },
+          ],
+        },
+        [34mtags[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8011
+          [34mall[39m: [
+            [34;4mApp\Models\Tag[39;24m {#7996
+              [34mid[39m: [35m1[39m,
+              [34mname[39m: [32m"[39m[32mLaravel[39m[32m"[39m,
+              [34mcreated_at[39m: [32m"[39m[32m2026-06-14 08:53:37[39m[32m"[39m,
+              [34mupdated_at[39m: [32m"[39m[32m2026-06-14 08:53:37[39m[32m"[39m,
+              [34mpivot[39m: [34;4mIlluminate\Database\Eloquent\Relations\Pivot[39;24m {#7288
+                [34mpost_id[39m: [35m1[39m,
+                [34mtag_id[39m: [35m1[39m,
+              },
+            },
+            [34;4mApp\Models\Tag[39;24m {#7245
+              [34mid[39m: [35m3[39m,
+              [34mname[39m: [32m"[39m[32mチュートリアル[39m[32m"[39m,
+              [34mcreated_at[39m: [32m"[39m[32m2026-06-14 08:53:47[39m[32m"[39m,
+              [34mupdated_at[39m: [32m"[39m[32m2026-06-14 08:53:47[39m[32m"[39m,
+              [34mpivot[39m: [34;4mIlluminate\Database\Eloquent\Relations\Pivot[39;24m {#8005
+                [34mpost_id[39m: [35m1[39m,
+                [34mtag_id[39m: [35m3[39m,
+              },
+            },
+          ],
+        },
+      },
+      [34;4mApp\Models\Post[39;24m {#7312
+        [34mid[39m: [35m2[39m,
+        [34mcreated_at[39m: [32m"[39m[32m2026-06-14 08:53:47[39m[32m"[39m,
+        [34mupdated_at[39m: [32m"[39m[32m2026-06-14 08:53:47[39m[32m"[39m,
+        [34mtitle[39m: [32m"[39m[32mPHPの基礎[39m[32m"[39m,
+        [34mcontent[39m: [32m"[39m[32mPHPの基本的な文法を学びましょう。[39m[32m"[39m,
+        [34mcomments[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8010
+          [34mall[39m: [
+            [34;4mApp\Models\Comment[39;24m {#7298
+              [34mid[39m: [35m3[39m,
+              [34mpost_id[39m: [35m2[39m,
+              [34mbody[39m: [32m"[39m[32mPHP初心者にも優しい内容ですね。[39m[32m"[39m,
+              [34mcreated_at[39m: [32m"[39m[32m2026-06-14 08:53:58[39m[32m"[39m,
+              [34mupdated_at[39m: [32m"[39m[32m2026-06-14 08:53:58[39m[32m"[39m,
+            },
+          ],
+        },
+        [34mtags[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8019
+          [34mall[39m: [
+            [34;4mApp\Models\Tag[39;24m {#7293
+              [34mid[39m: [35m2[39m,
+              [34mname[39m: [32m"[39m[32mPHP[39m[32m"[39m,
+              [34mcreated_at[39m: [32m"[39m[32m2026-06-14 08:53:37[39m[32m"[39m,
+              [34mupdated_at[39m: [32m"[39m[32m2026-06-14 08:53:37[39m[32m"[39m,
+              [34mpivot[39m: [34;4mIlluminate\Database\Eloquent\Relations\Pivot[39;24m {#8004
+                [34mpost_id[39m: [35m2[39m,
+                [34mtag_id[39m: [35m2[39m,
+              },
+            },
+            [34;4mApp\Models\Tag[39;24m {#7243
+              [34mid[39m: [35m3[39m,
+              [34mname[39m: [32m"[39m[32mチュートリアル[39m[32m"[39m,
+              [34mcreated_at[39m: [32m"[39m[32m2026-06-14 08:53:47[39m[32m"[39m,
+              [34mupdated_at[39m: [32m"[39m[32m2026-06-14 08:53:47[39m[32m"[39m,
+              [34mpivot[39m: [34;4mIlluminate\Database\Eloquent\Relations\Pivot[39;24m {#8031
+                [34mpost_id[39m: [35m2[39m,
+                [34mtag_id[39m: [35m3[39m,
+              },
+            },
+          ],
+        },
+      },
+    ],
+  }
